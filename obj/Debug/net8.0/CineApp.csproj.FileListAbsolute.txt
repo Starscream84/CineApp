@@ -1,0 +1,14 @@
+D:\Downloads\CineApp\bin\Debug\net8.0\CineApp.exe
+D:\Downloads\CineApp\bin\Debug\net8.0\CineApp.deps.json
+D:\Downloads\CineApp\bin\Debug\net8.0\CineApp.runtimeconfig.json
+D:\Downloads\CineApp\bin\Debug\net8.0\CineApp.dll
+D:\Downloads\CineApp\bin\Debug\net8.0\CineApp.pdb
+D:\Downloads\CineApp\obj\Debug\net8.0\CineApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Downloads\CineApp\obj\Debug\net8.0\CineApp.AssemblyInfoInputs.cache
+D:\Downloads\CineApp\obj\Debug\net8.0\CineApp.AssemblyInfo.cs
+D:\Downloads\CineApp\obj\Debug\net8.0\CineApp.csproj.CoreCompileInputs.cache
+D:\Downloads\CineApp\obj\Debug\net8.0\CineApp.dll
+D:\Downloads\CineApp\obj\Debug\net8.0\refint\CineApp.dll
+D:\Downloads\CineApp\obj\Debug\net8.0\CineApp.pdb
+D:\Downloads\CineApp\obj\Debug\net8.0\CineApp.genruntimeconfig.cache
+D:\Downloads\CineApp\obj\Debug\net8.0\ref\CineApp.dll

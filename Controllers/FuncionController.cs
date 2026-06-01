@@ -1,0 +1,78 @@
+using CineApp.Interfaces;
+using CineApp.Models;
+using CineApp.Views;
+
+namespace CineApp.Controllers
+{
+    public class FuncionController : IReportable
+    {
+        private List<Funcion> funciones;
+
+        public FuncionController(List<Funcion> funciones)
+        {
+            this.funciones = funciones;
+        }
+
+        public string Listar()
+        {
+            string resultado = "";
+            foreach (Funcion f in funciones)
+            {
+                resultado += f.ToString() + "\n";
+            }
+            return resultado;
+        }
+
+        public string Buscar(string nombre)
+        {
+            
+
+            foreach(Funcion f in funciones)
+            {
+                if(f.Pelicula.Nombre.Contains(nombre, StringComparison.OrdinalIgnoreCase))
+                {
+                    return f.ToString();
+                }
+            }
+            return "Funcion no encontrada.";
+        }
+
+        public bool VerificarDisponibilidad(int id)
+        {
+            foreach(Funcion f in funciones)
+            {
+                if(f.Id == id)
+                {
+                    return f.EntradasDisponibles > 0;
+                }
+            }
+            return false;
+        }
+
+        public void FuncionesMenu()
+        {
+            int opcion = 0;
+
+            do
+            {
+                opcion = new FuncionView(funciones).MostrarMenu();
+
+                switch (opcion)
+                {
+                    case 1:
+                        new FuncionView(funciones).MostrarListado();
+                        break;
+                    case 2:
+                        new FuncionView(funciones).MostrarBusqueda();
+                        break;
+                    case 0:
+                        new FuncionView(funciones).MostrarDisponibilidad();
+                        break;
+                    default:
+                        Console.WriteLine("Opcion invalida.");
+                        break;
+                }
+            } while (opcion != 0);
+        }
+    }
+}
