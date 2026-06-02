@@ -15,11 +15,23 @@ namespace CineApp.Controllers
         {
             this.empleados = empleados;
         }
-        public Empleado AccesoEmpleado(string nombre, string contrasena) 
+        public Empleado BuscarEmpleado(string nombre) 
         {
             foreach (Empleado e in empleados)
             {
-                if(e.Nombre == nombre && e.Contrasena == contrasena)
+                if(e.Nombre.Equals(nombre, StringComparison.OrdinalIgnoreCase))
+                {
+                    return e;
+                }
+            }
+            return null;
+        }
+
+        public Empleado AccesoEmpleado(string nombre, string contrasena)
+        {
+            foreach (Empleado e in empleados)
+            {
+                if (e.Nombre.Equals(nombre, StringComparison.OrdinalIgnoreCase) && e.Contrasena == contrasena)
                 {
                     return e;
                 }

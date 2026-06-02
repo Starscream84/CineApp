@@ -7,33 +7,36 @@ namespace CineApp.Views
     {
         private SalaController controller;
 
-        public SalaView(List<Sala> salas)
+        public SalaView(SalaController controller)
         {
-            controller = new SalaController(salas);
+            this.controller = controller;
         }
 
         public void MostrarSalas()
         {
-            Console.WriteLine("--- Salas ---");
+            Console.WriteLine(" Salas");
             Console.WriteLine(controller.VerSala());
         }
 
         public void MostrarDisponibilidad()
         {
-            Console.Write("Ingrese el ID de sala: ");
+            Console.Write("\n Ingrese el ID de sala: ");
             int id = int.Parse(Console.ReadLine());
             controller.VerificarDisponibilidad(id);
-            Console.WriteLine("Disponiblidad actualizada");
+            Console.WriteLine(" Disponiblidad actualizada");
         }
 
         public int MostrarMenu()
         {
-            Console.WriteLine("\n--- Salas ---");
-            Console.WriteLine("1. Ver salas");
-            Console.WriteLine("2. Ver disponibilidad");
-            Console.WriteLine("0. Volver");
-
-            Console.Write("Opcion: ");
+            Console.WriteLine("\n -----------------------");
+            Console.WriteLine(" *        Salas         *");
+            Console.WriteLine(" *----------------------*");
+            Console.WriteLine(" * 1. Ver salas         *");
+            Console.WriteLine(" * 2. Disponibilidad    *");
+            Console.WriteLine(" * 0. Volver            *");
+            Console.WriteLine(" *----------------------*");
+            Console.WriteLine();
+            Console.Write(" Opcion: ");
             return int.Parse(Console.ReadLine());
         }
 

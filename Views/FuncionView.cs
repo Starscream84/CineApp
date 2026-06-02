@@ -7,20 +7,25 @@ namespace CineApp.Views
     {
         private FuncionController controller;
 
-        public FuncionView(List<Funcion> funciones)
+        public FuncionView(FuncionController controller)
         {
-            controller = new FuncionController(funciones);
+            this.controller = controller;
         }
 
         public void MostrarListado()
         {
-            Console.WriteLine("--- Funciones ---");
+            Console.ForegroundColor = ConsoleColor.Green;
+            Console.WriteLine(" FUNCIONES");
+            Console.WriteLine($"\n {"ID",-4} {"TITULO",-25} {"SALA",-10} {"HORARIO",-15} {"PRECIO",-10} {"DISPONIBLES", -10}");
+            Console.Write(" ");
+            Console.WriteLine(new string('-', 110));
+            Console.ResetColor();
             Console.WriteLine(controller.Listar());
         }
 
         public void MostrarBusqueda()
         {
-            Console.WriteLine("--- Buscar Funcion ---");
+            Console.WriteLine(" Buscar Funcion");
             Console.Write(" Ingrese el nombre de la pelicula: ");
             string nombre = Console.ReadLine();
             Console.WriteLine(controller.Buscar(nombre));
@@ -28,26 +33,32 @@ namespace CineApp.Views
 
         public void MostrarDisponibilidad()
         {
-            Console.Write("Ingrese el ID de funcion: ");
+            Console.Write("\n Ingrese el ID de funcion: ");
             int id = int.Parse(Console.ReadLine());
 
             if(controller.VerificarDisponibilidad(id))
             {
-                Console.WriteLine("Hay entradas disponibles");
+                Console.WriteLine(" Hay entradas disponibles");
             }
             else
             {
-                Console.WriteLine("No hay entradas disponibles");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine(" No hay entradas disponibles");
+                Console.ResetColor();
             }
         }
 
         public int MostrarMenu()
         {
-            Console.WriteLine("\n--- Ventas ---");
-            Console.WriteLine("1. Ver funciones");
-            Console.WriteLine("2. Buscar funcion");
-            Console.WriteLine("3. Ver disponibilidad");
-            Console.WriteLine("0. Volver");
+            Console.WriteLine("\n  ----------------------");
+            Console.WriteLine(" *      Funciones       *");
+            Console.WriteLine(" *----------------------*");
+            Console.WriteLine(" * 1. Ver funciones     *");
+            Console.WriteLine(" * 2. Buscar funcion    *");
+            Console.WriteLine(" * 3. Disponibilidad    *");
+            Console.WriteLine(" * 0. Volver");
+            Console.WriteLine(" *----------------------*");
+            Console.WriteLine();
             Console.Write("Opcion: ");
             return int.Parse(Console.ReadLine());
         }

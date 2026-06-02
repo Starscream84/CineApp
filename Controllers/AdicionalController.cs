@@ -43,17 +43,18 @@ namespace CineApp.Controllers
         public void AdicionalesMenu()
         {
             int opcion = 0;
+            AdicionalView view = new AdicionalView(this);
 
             do
             {
-                opcion = new AdicionalView(adicional).MostrarMenu();
+                opcion = view.MostrarMenu();
                 switch (opcion)
                 {
                     case 1:
-                        new AdicionalView(adicional).MostrarListado();
+                        view.MostrarListado();
                         break;
                     case 2:
-                        new AdicionalView(adicional).MostrarBusqueda();
+                        view.MostrarBusqueda();
                         break;
                     case 0:
                         break;

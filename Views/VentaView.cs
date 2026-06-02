@@ -7,16 +7,20 @@ namespace CineApp.Views
     {
         private VentaController controller;
 
-        public VentaView(List<Venta> ventas)
+        public VentaView(VentaController controller)
         {
-            controller = new VentaController(ventas);
+            this.controller = controller;
         }
 
         public int VentaMenu()
         {
-            Console.WriteLine("\n--- Ventas ---");
-            Console.WriteLine("1. Registrar venta");
-            Console.WriteLine("0. Volver");
+            Console.WriteLine("\n  ----------------------");
+            Console.WriteLine(" *         Ventas       *");
+            Console.WriteLine(" *----------------------*");
+            Console.WriteLine(" * 1. Registrar venta   *");
+            Console.WriteLine(" * 0. Volver            *");
+            Console.WriteLine(" *----------------------*");
+            Console.WriteLine();
             Console.Write("Opcion: ");
             return int.Parse(Console.ReadLine());
         }
@@ -26,10 +30,10 @@ namespace CineApp.Views
             Console.WriteLine("--- Registrar Venta ---");
 
             // 1. Elegir funcion
-            Console.WriteLine("\n --- Funciones disponibles ---");
+            Console.WriteLine(" Funciones disponibles");
             Console.WriteLine(new FuncionController(funciones).Listar());
 
-            Console.Write("Ingrese el ID de la funcion: ");
+            Console.Write("\n Ingrese el ID de la funcion: ");
             int idFuncion = int.Parse(Console.ReadLine());
 
             Funcion funcion = null;
@@ -43,12 +47,14 @@ namespace CineApp.Views
 
             if(funcion == null)
             {
-                Console.WriteLine("Funcion no encontrada.");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine(" Funcion no encontrada.");
+                Console.ResetColor();
                 return;
             }
 
             // 2. Cantidad de entradas
-            Console.Write("Ingrese cantidad de entradas: ");
+            Console.Write(" Ingrese cantidad de entradas: ");
             int cantidad = int.Parse(Console.ReadLine());
 
             // Crear venta y entrada
@@ -58,13 +64,13 @@ namespace CineApp.Views
             venta.Entradas.Add(entrada);
             
             // 3. Adicionales
-            Console.Write("¿Desea agregar adicionales? (s/n): ");
+            Console.Write("\n ¿Desea agregar adicionales? (s/n): ");
             if(Console.ReadLine() == "s")
             {
                 AdicionalController adicionalController = new AdicionalController(adicionales);
                 Console.WriteLine(adicionalController.Listar());
 
-                Console.Write("Ingrese el ID del adicional: ");
+                Console.Write("\n Ingrese el ID del adicional: ");
                 int id = int.Parse(Console.ReadLine());
 
                 foreach(Adicional a in adicionales)

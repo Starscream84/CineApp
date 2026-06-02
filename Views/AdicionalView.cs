@@ -12,9 +12,9 @@ namespace CineApp.Views
     {
         private AdicionalController controller;
 
-        public AdicionalView(List<Adicional> adicional)
+        public AdicionalView(AdicionalController controller)
         {
-            controller = new AdicionalController(adicional);
+            this.controller = controller;
         }
 
         public void MostrarListado()
@@ -26,19 +26,22 @@ namespace CineApp.Views
 
         public void MostrarBusqueda()
         {
-            Console.WriteLine("--- Buscar Producto ---");
+            Console.WriteLine(" Buscar Producto ");
             Console.Write(" Ingrese el nombre a buscar: ");
             string nombre = Console.ReadLine();
             Console.WriteLine(controller.Buscar(nombre));
         }
         public int MostrarMenu()
         {
-            Console.WriteLine("\n--- Adicionales ---");
-            Console.WriteLine("1. Ver adicionales");
-            Console.WriteLine("2. Buscar adicional");
-            Console.WriteLine("0. Volver");
+            Console.WriteLine("\n  ----------------------");
+            Console.WriteLine(" *      Adicionales     *");
+            Console.WriteLine(" *----------------------*");
+            Console.WriteLine(" * 1. Ver adicionales   *");
+            Console.WriteLine(" * 2. Buscar adicional  *");
+            Console.WriteLine(" * 0. Volver            *");
+            Console.WriteLine(" *----------------------*");
 
-            Console.Write("Opcion: ");
+            Console.Write(" Opcion: ");
             return int.Parse(Console.ReadLine());
         }
     }

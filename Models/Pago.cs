@@ -8,6 +8,8 @@ namespace CineApp.Models
         public DateTime Fecha { get; set; }       
         public Venta Venta { get; set; }
 
+        public double Descuento { get; set; }
+
         public Pago(Venta venta, string metodoPago)
         {
             Venta = venta;
@@ -19,6 +21,12 @@ namespace CineApp.Models
 
         public bool ProcesarPago()
         {
+            if(MetodoPago == "Efectivo")
+            {
+                Descuento = Monto * 0.10;
+                Monto = Monto - Descuento;
+            }
+
             if(Monto > 0)
             {
                 Estado = "Pago confirmado";

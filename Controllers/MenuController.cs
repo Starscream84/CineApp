@@ -29,22 +29,28 @@ namespace CineApp.Controllers
                 switch (opcion)
                 {
                     case 1:
-                        new PeliculaController(cine.Peliculas).PeliculasMenu();
+                        PeliculaController peliculaController = new PeliculaController(cine.Peliculas);
+                        peliculaController.PeliculasMenu();
                         break;
                     case 2:
-                        new FuncionController(cine.Funciones).FuncionesMenu();
+                        FuncionController funcionController = new FuncionController(cine.Funciones);
+                        funcionController.FuncionesMenu();
                         break;
                     case 3:
-                        new SalaController(cine.Salas).SalasMenu();
+                        SalaController salaController = new SalaController(cine.Salas);
+                        salaController.SalasMenu();
                         break;
                     case 4:
-                        new AdicionalController(cine.Adicionales).AdicionalesMenu();
+                        AdicionalController adicionalController = new AdicionalController(cine.Adicionales);
+                        adicionalController.AdicionalesMenu();
                         break;
                     case 5:
-                        new VentaController(cine.Ventas).VentasMenu(empleado, cine.Funciones, cine.Adicionales);
+                        VentaController ventaController = new VentaController(cine.Ventas);
+                        ventaController.VentasMenu(empleado, cine.Funciones, cine.Adicionales);
                         break;
                     case 6:
-                        new EntradaController(cine.Entradas).EntradasMenu(cine.Funciones);
+                        EntradaController entradaController = new EntradaController(cine.Entradas);
+                        entradaController.EntradasMenu(cine.Funciones);
                         break;
                     default:
                         break;

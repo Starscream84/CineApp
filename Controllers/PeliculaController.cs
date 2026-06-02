@@ -39,18 +39,19 @@ namespace CineApp.Controllers
         public void PeliculasMenu()
         {
             int opcion = 0;
+            PeliculaView view = new PeliculaView(this);
 
             do
             {
-                opcion = new PeliculaView(peliculas).MostrarMenu();
+                opcion = view.MostrarMenu();
 
                 switch (opcion)
                 {
                     case 1:
-                        new PeliculaView(peliculas).MostrarListado();
+                        view.MostrarListado();
                         break;
                     case 2:
-                        new PeliculaView(peliculas).MostrarBusqueda();
+                        view.MostrarBusqueda();
                         break;
                     case 0:
                         break;

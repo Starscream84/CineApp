@@ -36,18 +36,19 @@ namespace CineApp.Controllers
         public void SalasMenu()
         {
             int opcion = 0;
+            SalaView view = new SalaView(this);
 
             do
             {
-                opcion = new SalaView(salas).MostrarMenu();
+                opcion = view.MostrarMenu();
 
                 switch (opcion)
                 {
                     case 1:
-                        new SalaView(salas).MostrarSalas();
+                        view.MostrarSalas();
                         break;
                     case 2:
-                        new SalaView(salas).MostrarDisponibilidad();
+                        view.MostrarDisponibilidad();
                         break;
                     case 0:
                         break;

@@ -22,6 +22,6 @@ namespace CineApp.Models
         }
 
         public override string ToString() =>
-            $"[{Id}] {Pelicula.Nombre} | Sala {Sala.Numero} | {Horario:dd/MM/yyyy HH:mm} | ${Precio:F2} | Lugares: {EntradasDisponibles}";
+            $" {Id, -4} {Pelicula.Nombre, -25} {Sala.Numero, -4} {Horario:dd/MM/yyyy HH:mm} {" ",-15} ${Precio:F2} {" ",-10} {EntradasDisponibles, -15}";
     }
 }

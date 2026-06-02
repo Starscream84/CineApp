@@ -37,7 +37,7 @@ namespace CineApp.Controllers
         public void VentasMenu(Empleado empleado, List<Funcion> funciones, List<Adicional> adicionales)
         {
             int opcion;
-            VentaView view = new VentaView(ventas);
+            VentaView view = new VentaView(this);
 
             do
             {

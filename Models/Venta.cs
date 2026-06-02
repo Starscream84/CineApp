@@ -25,6 +25,6 @@ namespace CineApp.Models
         }
 
         public override string ToString() =>
-            $"[{Id}] Venta - {Fecha:dd/MM/yyyy HH:mm} - Empleado: {Empleado.Nombre} - Total: {Total}";
+            $"{Id} Venta - {Fecha:dd/MM/yyyy HH:mm} - Empleado: {Empleado.Nombre} - Total: {Total}";
     }
 }

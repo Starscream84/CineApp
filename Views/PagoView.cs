@@ -19,16 +19,20 @@ namespace CineApp.Views
         
         public void MostrarPago()
         {
-            Console.WriteLine("--- Forma de Pago ---");
-            Console.WriteLine("1. Efectivo");
-            Console.WriteLine("2. Tarjeta");
-            Console.Write("Seleccione una opcion: ");
+            Console.WriteLine("\n *---------------------------*");
+            Console.WriteLine("          Forma de Pago");
+            Console.WriteLine(" *---------------------------*");
+            Console.WriteLine("  1. Efectivo (10% DESCUENTO)");
+            Console.WriteLine("  2. Tarjeta");
+            Console.WriteLine(" *---------------------------*");
+            Console.WriteLine();
+            Console.Write("\n Seleccione una opcion: ");
             string opcion = Console.ReadLine();
 
             string metodo = opcion == "1" ? "Efectivo" : "Tarjeta";
             controller.SeleccionarFormaPago(metodo);
 
-            Console.WriteLine("--- Confirmar Pago ---");
+            Console.WriteLine(" Confirmar Pago");
             controller.ConfirmarPago();
         }
     }

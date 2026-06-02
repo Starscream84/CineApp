@@ -52,21 +52,21 @@ namespace CineApp.Controllers
         public void FuncionesMenu()
         {
             int opcion = 0;
-
+            FuncionView view = new FuncionView(this);
             do
             {
-                opcion = new FuncionView(funciones).MostrarMenu();
+                opcion = view.MostrarMenu();
 
                 switch (opcion)
                 {
                     case 1:
-                        new FuncionView(funciones).MostrarListado();
+                        view.MostrarListado();
                         break;
                     case 2:
-                        new FuncionView(funciones).MostrarBusqueda();
+                        view.MostrarBusqueda();
                         break;
                     case 3:
-                        new FuncionView(funciones).MostrarDisponibilidad();
+                        view.MostrarDisponibilidad();
                         break;
                     case 0:
                         break;

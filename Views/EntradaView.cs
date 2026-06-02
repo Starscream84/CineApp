@@ -14,28 +14,32 @@ namespace CineApp.Views
         private EntradaController controller;
         private List<Funcion> funciones;
 
-        public EntradaView(List<Entrada> entradas, List<Funcion> funciones)
+        public EntradaView(EntradaController controller, List<Funcion> funciones)
         {
-            controller = new EntradaController(entradas);
+            this.controller = controller;
             this.funciones = funciones;
         }
 
         public int EntradaMenu()
         {
-            Console.WriteLine("\n --- Entradas ---");
-            Console.WriteLine("1. Vender entrada");
-            Console.WriteLine("0. Volver");
-            Console.Write("Opcion: ");
+            Console.WriteLine("\n  ----------------------");
+            Console.WriteLine(" *       Entradas       *");
+            Console.WriteLine(" *----------------------*");
+            Console.WriteLine(" * 1. Vender entrada    *");
+            Console.WriteLine(" * 0. Volver            *");
+            Console.WriteLine(" *----------------------*");
+            Console.WriteLine();
+            Console.Write(" Opcion: ");
             return int.Parse(Console.ReadLine());
         }
 
         public void MostrarVenta()
         {
-            Console.WriteLine("--- Funciones disponibles ---");
+            Console.WriteLine(" Funciones disponibles");
             FuncionController funcionController = new FuncionController(funciones);
             Console.WriteLine(funcionController.Listar());
 
-            Console.Write("Ingrese el ID de funcion: ");
+            Console.Write(" Ingrese el ID de funcion: ");
             int idFuncion = int.Parse(Console.ReadLine());
 
             Funcion funcion = null;
@@ -49,11 +53,13 @@ namespace CineApp.Views
 
             if(funcion == null)
             {
-                Console.WriteLine("Funcion no encontrada.");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine(" Funcion no encontrada.");
+                Console.ResetColor();
                 return;
             }
 
-            Console.Write("Ingrese cantidad de entradas: ");
+            Console.Write(" Ingrese cantidad de entradas: ");
             int cantidad = int.Parse(Console.ReadLine());
 
             controller.VenderEntradas(funcion, cantidad);

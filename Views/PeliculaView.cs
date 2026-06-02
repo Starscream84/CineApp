@@ -1,5 +1,6 @@
 using CineApp.Controllers;
 using CineApp.Models;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace CineApp.Views
 {
@@ -7,20 +8,25 @@ namespace CineApp.Views
     {
         private PeliculaController controller;
 
-        public PeliculaView(List<Pelicula> peliculas)
+        public PeliculaView(PeliculaController controller)
         {
-            controller = new PeliculaController(peliculas);
+            this.controller = controller;
         }
 
         public void MostrarListado()
         {
-            Console.WriteLine("--- Peliculas ---");
+            Console.ForegroundColor = ConsoleColor.Green;
+            Console.WriteLine(" PELICULAS");
+            Console.WriteLine($"\n {"ID",-4} {"TITULO",-25} {"GENERO",-20} {"DURACION",-15} {"CLASIFICACION",-15} {"IDIOMA",-20} {"AÑO",-6}");
+            Console.Write(" ");
+            Console.WriteLine(new string('-', 110));
+            Console.ResetColor();
             Console.WriteLine(controller.Listar());
         }
        
         public void MostrarBusqueda()
         {
-            Console.WriteLine("--- Buscar Pelicula ---");
+            Console.WriteLine(" Buscar Pelicula");
             Console.Write(" Ingrese el nombre de la pelicula: ");
             string nombre = Console.ReadLine();
             Console.WriteLine(controller.Buscar(nombre));
@@ -28,12 +34,15 @@ namespace CineApp.Views
 
         public int MostrarMenu()
         {
-            Console.WriteLine("\n--- Peliculas ---");
-            Console.WriteLine("1. Ver peliculas");
-            Console.WriteLine("2. Buscar pelicula");
-            Console.WriteLine("0. Volver");
-
-            Console.Write("Opcion: ");
+            Console.WriteLine("\n -----------------------");
+            Console.WriteLine(" *       Peliculas      *");
+            Console.WriteLine(" *----------------------*");
+            Console.WriteLine(" * 1. Ver peliculas     *");
+            Console.WriteLine(" * 2. Buscar pelicula   *");
+            Console.WriteLine(" * 0. Volver            *");
+            Console.WriteLine(" *----------------------*");
+            Console.WriteLine();
+            Console.Write(" Opcion: ");
             return int.Parse(Console.ReadLine());
         }
     }

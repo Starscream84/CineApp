@@ -28,33 +28,41 @@ namespace CineApp.Views
 
         public void CineAcceso()
         {
-            Console.WriteLine($"--- Bienvenido a {cine.Nombre} ---");
+            Console.ForegroundColor = ConsoleColor.Green;
+            Console.WriteLine($" Bienvenido a {cine.Nombre}");
+            Console.ResetColor();
 
             EmpleadoView empleadoView = new EmpleadoView(cine.Empleados);
             Empleado empleado = empleadoView.MostrarAcceso();
 
             if (empleado == null)
             {
-                Console.WriteLine(" Acceso denegado.");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine("\n Acceso denegado.");
+                Console.ResetColor();
                 return;
             }
-            
-            Console.WriteLine($"Bienvenido, {empleado.Nombre}");
+
+            Console.Clear();
             new MenuController(cine, empleado).IniciarMenu();
             
         }
 
         public int MostrarMenu()
         {
-            Console.WriteLine("- Menu Principal -");
-            Console.WriteLine("1. Peliculas");
-            Console.WriteLine("2. Funciones");
-            Console.WriteLine("3. Salas");
-            Console.WriteLine("4. Adicionales");
-            Console.WriteLine("5. Ventas");
-            Console.WriteLine("0. Salir");
+            Console.WriteLine("\n  ----------------------");
+            Console.WriteLine(" *     Menu Principal   *");
+            Console.WriteLine(" *----------------------*");
+            Console.WriteLine(" * 1. Peliculas         *");
+            Console.WriteLine(" * 2. Funciones         *");
+            Console.WriteLine(" * 3. Salas             *");
+            Console.WriteLine(" * 4. Adicionales       *");
+            Console.WriteLine(" * 5. Ventas            *");
+            Console.WriteLine(" * 0. Salir             *");
+            Console.WriteLine(" *----------------------*");
 
-            Console.Write("Opcion: ");
+            Console.WriteLine();
+            Console.Write(" Opcion: ");
             return int.Parse(Console.ReadLine());
         }
     }

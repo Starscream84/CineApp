@@ -35,7 +35,7 @@ namespace CineApp.Controllers
         public void EntradasMenu(List<Funcion> funciones)
         {
             int opcion = 0;
-            EntradaView view = new EntradaView(entradas, funciones);
+            EntradaView view = new EntradaView(this, funciones);
 
             do
             {
