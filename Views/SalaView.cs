@@ -28,6 +28,7 @@ namespace CineApp.Views
 
         public int MostrarMenu()
         {
+            Console.Clear();
             Console.WriteLine("\n -----------------------");
             Console.WriteLine(" *        Salas         *");
             Console.WriteLine(" *----------------------*");

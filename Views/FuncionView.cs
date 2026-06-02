@@ -16,7 +16,7 @@ namespace CineApp.Views
         {
             Console.ForegroundColor = ConsoleColor.Green;
             Console.WriteLine(" FUNCIONES");
-            Console.WriteLine($"\n {"ID",-4} {"TITULO",-25} {"SALA",-10} {"HORARIO",-15} {"PRECIO",-10} {"DISPONIBLES", -10}");
+            Console.WriteLine($"\n {"ID",-4} {"TITULO",-20} {"SALA",-10} {"DIA Y HORARIO",-15} {"PRECIO",-10} {"DISPONIBLES", -10}");
             Console.Write(" ");
             Console.WriteLine(new string('-', 110));
             Console.ResetColor();
@@ -25,6 +25,7 @@ namespace CineApp.Views
 
         public void MostrarBusqueda()
         {
+            Console.Clear();
             Console.WriteLine(" Buscar Funcion");
             Console.Write(" Ingrese el nombre de la pelicula: ");
             string nombre = Console.ReadLine();
@@ -33,6 +34,7 @@ namespace CineApp.Views
 
         public void MostrarDisponibilidad()
         {
+            Console.Clear();
             Console.Write("\n Ingrese el ID de funcion: ");
             int id = int.Parse(Console.ReadLine());
 
@@ -50,6 +52,7 @@ namespace CineApp.Views
 
         public int MostrarMenu()
         {
+            Console.Clear();
             Console.WriteLine("\n  ----------------------");
             Console.WriteLine(" *      Funciones       *");
             Console.WriteLine(" *----------------------*");

@@ -15,6 +15,7 @@ namespace CineApp.Views
 
         public void MostrarListado()
         {
+            Console.Clear();
             Console.ForegroundColor = ConsoleColor.Green;
             Console.WriteLine(" PELICULAS");
             Console.WriteLine($"\n {"ID",-4} {"TITULO",-25} {"GENERO",-20} {"DURACION",-15} {"CLASIFICACION",-15} {"IDIOMA",-20} {"AÑO",-6}");
@@ -26,6 +27,7 @@ namespace CineApp.Views
        
         public void MostrarBusqueda()
         {
+            Console.Clear();
             Console.WriteLine(" Buscar Pelicula");
             Console.Write(" Ingrese el nombre de la pelicula: ");
             string nombre = Console.ReadLine();

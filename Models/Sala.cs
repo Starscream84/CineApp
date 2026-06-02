@@ -21,6 +21,6 @@ namespace CineApp.Models
         public bool VerificarDisponibilidad() => Disponible;
 
         public override string ToString() =>
-            $"[{Id}]Sala {Numero} | Capacidad: {Capacidad} | Disponible: {Disponible}";
+            $" {Id} Sala {Numero} | Capacidad: {Capacidad} | Disponible: {Disponible}";
     }
 }

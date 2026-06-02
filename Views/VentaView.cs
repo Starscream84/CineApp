@@ -14,6 +14,7 @@ namespace CineApp.Views
 
         public int VentaMenu()
         {
+            Console.Clear();
             Console.WriteLine("\n  ----------------------");
             Console.WriteLine(" *         Ventas       *");
             Console.WriteLine(" *----------------------*");
@@ -27,6 +28,7 @@ namespace CineApp.Views
 
         public void MostrarRegistro(Empleado empleado, List<Funcion> funciones, List<Adicional> adicionales)
         {
+            Console.Clear();
             Console.WriteLine("--- Registrar Venta ---");
 
             // 1. Elegir funcion
@@ -91,6 +93,7 @@ namespace CineApp.Views
             {
                 Console.WriteLine(e.ToString());
             }
+
             foreach(Adicional a in venta.Adicionales)
             {
                 Console.WriteLine(a.ToString());

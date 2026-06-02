@@ -3,44 +3,88 @@
   "WorkspaceRootPath": "D:\\Downloads\\CineApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\views\\ventaview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:views\\ventaview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\views\\peliculaview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:views\\peliculaview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\views\\salaview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:views\\salaview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\views\\cineview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:views\\cineview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\controllers\\cinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:controllers\\cinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\views\\ventaview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:views\\ventaview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\controllers\\ventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:controllers\\ventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\models\\funcion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:models\\funcion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\models\\adicional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:models\\adicional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\controllers\\adicionalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:controllers\\adicionalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\views\\adicionalview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:views\\adicionalview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\controllers\\pagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:controllers\\pagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\views\\pagoview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:views\\pagoview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\controllers\\funcioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:controllers\\funcioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\views\\funcionview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:views\\funcionview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\views\\peliculaview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:views\\peliculaview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\models\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:models\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\views\\pagoview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:views\\pagoview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\models\\sala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:models\\sala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\models\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:models\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\interfaces\\ipagable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:interfaces\\ipagable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\controllers\\peliculacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:controllers\\peliculacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\views\\entradaview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -51,68 +95,28 @@
       "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:views\\empleadoview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\views\\cineview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:views\\cineview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\views\\adicionalview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:views\\adicionalview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\controllers\\entradacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:controllers\\entradacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\models\\funcion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:models\\funcion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\models\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:models\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\controllers\\cinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:controllers\\cinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\controllers\\pagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:controllers\\pagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\controllers\\peliculacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:controllers\\peliculacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\controllers\\entradacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:controllers\\entradacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\controllers\\salacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:controllers\\salacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\controllers\\adicionalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:controllers\\adicionalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\controllers\\funcioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:controllers\\funcioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\controllers\\ventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:controllers\\ventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\models\\entrada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:models\\entrada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\interfaces\\ipagable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:interfaces\\ipagable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|d:\\downloads\\cineapp\\models\\sala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C1D9A279-D7D1-DE62-1B4D-F4E6BE0B7B07}|CineApp.csproj|solutionrelative:models\\sala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -122,7 +126,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -134,7 +138,150 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Adicional.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Models\\Adicional.cs",
+              "RelativeDocumentMoniker": "Models\\Adicional.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Models\\Adicional.cs",
+              "RelativeToolTip": "Models\\Adicional.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T22:08:27.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "CineController.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\CineController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CineController.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Controllers\\CineController.cs",
+              "RelativeToolTip": "Controllers\\CineController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T00:00:34.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdicionalController.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\AdicionalController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdicionalController.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Controllers\\AdicionalController.cs",
+              "RelativeToolTip": "Controllers\\AdicionalController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAADQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:07:46.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VentaController.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\VentaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VentaController.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Controllers\\VentaController.cs",
+              "RelativeToolTip": "Controllers\\VentaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T23:18:38.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VentaView.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Views\\VentaView.cs",
+              "RelativeDocumentMoniker": "Views\\VentaView.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Views\\VentaView.cs",
+              "RelativeToolTip": "Views\\VentaView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T23:13:53.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CineView.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Views\\CineView.cs",
+              "RelativeDocumentMoniker": "Views\\CineView.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Views\\CineView.cs",
+              "RelativeToolTip": "Views\\CineView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T17:27:42.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SalaView.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Views\\SalaView.cs",
+              "RelativeDocumentMoniker": "Views\\SalaView.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Views\\SalaView.cs",
+              "RelativeToolTip": "Views\\SalaView.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T23:14:42.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T23:23:37.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PagoView.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Views\\PagoView.cs",
+              "RelativeDocumentMoniker": "Views\\PagoView.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Views\\PagoView.cs",
+              "RelativeToolTip": "Views\\PagoView.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:39:50.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PagoController.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\PagoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PagoController.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Controllers\\PagoController.cs",
+              "RelativeToolTip": "Controllers\\PagoController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T23:17:19.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FuncionController.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\FuncionController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FuncionController.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Controllers\\FuncionController.cs",
+              "RelativeToolTip": "Controllers\\FuncionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T23:16:45.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "Venta.cs",
               "DocumentMoniker": "D:\\Downloads\\CineApp\\Models\\Venta.cs",
               "RelativeDocumentMoniker": "Models\\Venta.cs",
@@ -147,72 +294,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
+              "Title": "AdicionalView.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Views\\AdicionalView.cs",
+              "RelativeDocumentMoniker": "Views\\AdicionalView.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Views\\AdicionalView.cs",
+              "RelativeToolTip": "Views\\AdicionalView.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:08:58.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "FuncionView.cs",
               "DocumentMoniker": "D:\\Downloads\\CineApp\\Views\\FuncionView.cs",
               "RelativeDocumentMoniker": "Views\\FuncionView.cs",
               "ToolTip": "D:\\Downloads\\CineApp\\Views\\FuncionView.cs",
               "RelativeToolTip": "Views\\FuncionView.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-01T23:26:05.311Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "PagoView.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Views\\PagoView.cs",
-              "RelativeDocumentMoniker": "Views\\PagoView.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Views\\PagoView.cs",
-              "RelativeToolTip": "Views\\PagoView.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAAACIAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T16:39:50.549Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 14,
               "Title": "PeliculaView.cs",
               "DocumentMoniker": "D:\\Downloads\\CineApp\\Views\\PeliculaView.cs",
               "RelativeDocumentMoniker": "Views\\PeliculaView.cs",
               "ToolTip": "D:\\Downloads\\CineApp\\Views\\PeliculaView.cs",
               "RelativeToolTip": "Views\\PeliculaView.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAA7wBEAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAB0AAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-01T23:23:04.035Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "SalaView.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Views\\SalaView.cs",
-              "RelativeDocumentMoniker": "Views\\SalaView.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Views\\SalaView.cs",
-              "RelativeToolTip": "Views\\SalaView.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAACgAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T23:14:42.783Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "VentaView.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Views\\VentaView.cs",
-              "RelativeDocumentMoniker": "Views\\VentaView.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Views\\VentaView.cs",
-              "RelativeToolTip": "Views\\VentaView.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T23:13:53.385Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 15,
               "Title": "Pago.cs",
               "DocumentMoniker": "D:\\Downloads\\CineApp\\Models\\Pago.cs",
               "RelativeDocumentMoniker": "Models\\Pago.cs",
@@ -225,124 +346,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 16,
               "Title": "Pelicula.cs",
               "DocumentMoniker": "D:\\Downloads\\CineApp\\Models\\Pelicula.cs",
               "RelativeDocumentMoniker": "Models\\Pelicula.cs",
               "ToolTip": "D:\\Downloads\\CineApp\\Models\\Pelicula.cs",
               "RelativeToolTip": "Models\\Pelicula.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAA7wBwAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-01T23:24:15.304Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAswBQAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 17,
+              "Title": "Sala.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Models\\Sala.cs",
+              "RelativeDocumentMoniker": "Models\\Sala.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Models\\Sala.cs",
+              "RelativeToolTip": "Models\\Sala.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwBkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T23:23:37.096Z",
+              "WhenOpened": "2026-06-01T23:21:29.467Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Funcion.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Models\\Funcion.cs",
-              "RelativeDocumentMoniker": "Models\\Funcion.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Models\\Funcion.cs",
-              "RelativeToolTip": "Models\\Funcion.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T23:20:10.796Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "EntradaView.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Views\\EntradaView.cs",
-              "RelativeDocumentMoniker": "Views\\EntradaView.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Views\\EntradaView.cs",
-              "RelativeToolTip": "Views\\EntradaView.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T23:29:18.016Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "EmpleadoView.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Views\\EmpleadoView.cs",
-              "RelativeDocumentMoniker": "Views\\EmpleadoView.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Views\\EmpleadoView.cs",
-              "RelativeToolTip": "Views\\EmpleadoView.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAADgAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T23:26:26.876Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "CineView.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Views\\CineView.cs",
-              "RelativeDocumentMoniker": "Views\\CineView.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Views\\CineView.cs",
-              "RelativeToolTip": "Views\\CineView.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAAACcAAAA7AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T17:27:42.415Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "AdicionalView.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Views\\AdicionalView.cs",
-              "RelativeDocumentMoniker": "Views\\AdicionalView.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Views\\AdicionalView.cs",
-              "RelativeToolTip": "Views\\AdicionalView.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAA7AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T16:08:58.74Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "EntradaController.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\EntradaController.cs",
-              "RelativeDocumentMoniker": "Controllers\\EntradaController.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Controllers\\EntradaController.cs",
-              "RelativeToolTip": "Controllers\\EntradaController.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAAACgAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T23:43:09.734Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "EmpleadoController.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\EmpleadoController.cs",
-              "RelativeDocumentMoniker": "Controllers\\EmpleadoController.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Controllers\\EmpleadoController.cs",
-              "RelativeToolTip": "Controllers\\EmpleadoController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T17:16:32.707Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 18,
               "Title": "Empleado.cs",
               "DocumentMoniker": "D:\\Downloads\\CineApp\\Models\\Empleado.cs",
               "RelativeDocumentMoniker": "Models\\Empleado.cs",
@@ -355,33 +385,98 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "CineController.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\CineController.cs",
-              "RelativeDocumentMoniker": "Controllers\\CineController.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Controllers\\CineController.cs",
-              "RelativeToolTip": "Controllers\\CineController.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAqwC4AAABRAAAAAAAAAA==",
+              "DocumentIndex": 19,
+              "Title": "IPagable.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Interfaces\\IPagable.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IPagable.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Interfaces\\IPagable.cs",
+              "RelativeToolTip": "Interfaces\\IPagable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T00:00:34.318Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "PagoController.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\PagoController.cs",
-              "RelativeDocumentMoniker": "Controllers\\PagoController.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Controllers\\PagoController.cs",
-              "RelativeToolTip": "Controllers\\PagoController.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T23:17:19.622Z",
+              "WhenOpened": "2026-06-01T23:22:36.82Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 20,
+              "Title": "PeliculaController.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\PeliculaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PeliculaController.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Controllers\\PeliculaController.cs",
+              "RelativeToolTip": "Controllers\\PeliculaController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T23:17:43.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EntradaView.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Views\\EntradaView.cs",
+              "RelativeDocumentMoniker": "Views\\EntradaView.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Views\\EntradaView.cs",
+              "RelativeToolTip": "Views\\EntradaView.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAACYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T23:29:18.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EmpleadoView.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Views\\EmpleadoView.cs",
+              "RelativeDocumentMoniker": "Views\\EmpleadoView.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Views\\EmpleadoView.cs",
+              "RelativeToolTip": "Views\\EmpleadoView.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T23:26:26.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Funcion.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Models\\Funcion.cs",
+              "RelativeDocumentMoniker": "Models\\Funcion.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Models\\Funcion.cs",
+              "RelativeToolTip": "Models\\Funcion.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T23:20:10.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EmpleadoController.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\EmpleadoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmpleadoController.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Controllers\\EmpleadoController.cs",
+              "RelativeToolTip": "Controllers\\EmpleadoController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAACcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T17:16:32.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EntradaController.cs",
+              "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\EntradaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EntradaController.cs",
+              "ToolTip": "D:\\Downloads\\CineApp\\Controllers\\EntradaController.cs",
+              "RelativeToolTip": "Controllers\\EntradaController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T23:43:09.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
               "Title": "SalaController.cs",
               "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\SalaController.cs",
               "RelativeDocumentMoniker": "Controllers\\SalaController.cs",
@@ -389,38 +484,11 @@
               "RelativeToolTip": "Controllers\\SalaController.cs",
               "ViewState": "AgIAACYAAAAAAAAAAAAAAC4AAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T23:18:10.937Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T23:18:10.937Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "AdicionalController.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\AdicionalController.cs",
-              "RelativeDocumentMoniker": "Controllers\\AdicionalController.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Controllers\\AdicionalController.cs",
-              "RelativeToolTip": "Controllers\\AdicionalController.cs",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAAADQAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T16:07:46.843Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "FuncionController.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\FuncionController.cs",
-              "RelativeDocumentMoniker": "Controllers\\FuncionController.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Controllers\\FuncionController.cs",
-              "RelativeToolTip": "Controllers\\FuncionController.cs",
-              "ViewState": "AgIAADUAAAAAAAAAAAAAAD8AAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T23:16:45.873Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 27,
               "Title": "MenuController.cs",
               "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\MenuController.cs",
               "RelativeDocumentMoniker": "Controllers\\MenuController.cs",
@@ -428,25 +496,11 @@
               "RelativeToolTip": "Controllers\\MenuController.cs",
               "ViewState": "AgIAABsAAAAAAAAAAAAAADAAAABfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T23:45:11.298Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T23:45:11.298Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "PeliculaController.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\PeliculaController.cs",
-              "RelativeDocumentMoniker": "Controllers\\PeliculaController.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Controllers\\PeliculaController.cs",
-              "RelativeToolTip": "Controllers\\PeliculaController.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAADwvy8AAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T23:17:43.002Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 28,
               "Title": "Entrada.cs",
               "DocumentMoniker": "D:\\Downloads\\CineApp\\Models\\Entrada.cs",
               "RelativeDocumentMoniker": "Models\\Entrada.cs",
@@ -455,43 +509,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-01T23:19:51.383Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "VentaController.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Controllers\\VentaController.cs",
-              "RelativeDocumentMoniker": "Controllers\\VentaController.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Controllers\\VentaController.cs",
-              "RelativeToolTip": "Controllers\\VentaController.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAACkAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T23:18:38.413Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "Sala.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Models\\Sala.cs",
-              "RelativeDocumentMoniker": "Models\\Sala.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Models\\Sala.cs",
-              "RelativeToolTip": "Models\\Sala.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAABcAAABXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T23:21:29.467Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "IPagable.cs",
-              "DocumentMoniker": "D:\\Downloads\\CineApp\\Interfaces\\IPagable.cs",
-              "RelativeDocumentMoniker": "Interfaces\\IPagable.cs",
-              "ToolTip": "D:\\Downloads\\CineApp\\Interfaces\\IPagable.cs",
-              "RelativeToolTip": "Interfaces\\IPagable.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T23:22:36.82Z"
             }
           ]
         }

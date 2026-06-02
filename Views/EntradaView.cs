@@ -22,6 +22,7 @@ namespace CineApp.Views
 
         public int EntradaMenu()
         {
+            Console.Clear();
             Console.WriteLine("\n  ----------------------");
             Console.WriteLine(" *       Entradas       *");
             Console.WriteLine(" *----------------------*");
@@ -35,6 +36,7 @@ namespace CineApp.Views
 
         public void MostrarVenta()
         {
+            Console.Clear();
             Console.WriteLine(" Funciones disponibles");
             FuncionController funcionController = new FuncionController(funciones);
             Console.WriteLine(funcionController.Listar());

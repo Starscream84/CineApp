@@ -23,10 +23,10 @@ namespace CineApp.Controllers
 
             if(metodo == "Efectivo")
             {
-                Console.WriteLine("¡10% de DESCUENTO por pagar en efectivo!");
-                Console.WriteLine(" Original: ${pago.Venta.Total:F2}");
-                Console.WriteLine(" Descuento: ${pago.Venta.Total * 0.10:F2}");
-                Console.WriteLine("Total a pagar: ${pago.Venta.Total * 0.90:F2");
+                Console.WriteLine(" ¡10% de DESCUENTO por pagar en efectivo!");
+                Console.WriteLine($" Original: ${pago.Venta.Total:F2}");
+                Console.WriteLine($" Descuento: ${pago.Venta.Total * 0.10:F2}");
+                Console.WriteLine($" Total a pagar: ${pago.Venta.Total * 0.90:F2}");
             }
         }
 

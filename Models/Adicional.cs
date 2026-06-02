@@ -19,6 +19,6 @@ namespace CineApp.Models
         }
 
         public override string ToString() =>
-            $"{Id}{Nombre} {Cantidad} ${Total:F2} {Categoria}";
+            $"{Id} {Nombre} {Cantidad} ${Precio:F2} {Categoria}";
     }
 }

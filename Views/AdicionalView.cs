@@ -19,6 +19,7 @@ namespace CineApp.Views
 
         public void MostrarListado()
         {
+            Console.Clear();
             Console.WriteLine("--- Productos Adicionales ---");
             Console.WriteLine("Id     Nombre     Precio    Cantidad    Categoria");
             Console.WriteLine(controller.Listar());
@@ -33,6 +34,7 @@ namespace CineApp.Views
         }
         public int MostrarMenu()
         {
+            Console.Clear();
             Console.WriteLine("\n  ----------------------");
             Console.WriteLine(" *      Adicionales     *");
             Console.WriteLine(" *----------------------*");
