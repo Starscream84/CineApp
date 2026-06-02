@@ -60,6 +60,5 @@ namespace CineApp.Controllers
                 }
             } while (opcion != 0);
         }
-
     }
 }

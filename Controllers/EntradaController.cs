@@ -17,11 +17,11 @@ namespace CineApp.Controllers
             this.entradas = entradas;
         }
 
-        public void VenderEntradas(Funcion funcion, int cantidad, string asiento)
+        public void VenderEntradas(Funcion funcion, int cantidad)
         {
             if(funcion.EntradasDisponibles >= cantidad)
             {
-                Entrada nueva = new Entrada(entradas.Count + 1, funcion, cantidad, asiento);
+                Entrada nueva = new Entrada(entradas.Count + 1, funcion, cantidad);
                 entradas.Add(nueva);
                 funcion.EntradasDisponibles -= cantidad;
                 Console.WriteLine(" Entrada vendida: " + nueva.ToString());
@@ -32,18 +32,21 @@ namespace CineApp.Controllers
             }
         }
 
-        public void EntradasMenu()
+        public void EntradasMenu(List<Funcion> funciones)
         {
             int opcion = 0;
+            EntradaView view = new EntradaView(entradas, funciones);
 
             do
             {
+                opcion = view.EntradaMenu();
                 switch (opcion)
                 {
                     case 1:
-                        
+                        view.MostrarVenta();
                         break;
-                    
+                    case 0:
+                        break;
                     default:
                         Console.WriteLine("Opcion invalida.");
                         break;

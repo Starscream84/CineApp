@@ -41,13 +41,12 @@ namespace CineApp.Controllers
                         new AdicionalController(cine.Adicionales).AdicionalesMenu();
                         break;
                     case 5:
-                        new VentaController(cine.Ventas).VentasMenu(empleado, cine.Entradas, cine.Adicionales);
+                        new VentaController(cine.Ventas).VentasMenu(empleado, cine.Funciones, cine.Adicionales);
                         break;
                     case 6:
-                        
+                        new EntradaController(cine.Entradas).EntradasMenu(cine.Funciones);
                         break;
                     default:
-                        
                         break;
                 }
             } while (opcion != 0);

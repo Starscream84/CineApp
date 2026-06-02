@@ -18,7 +18,8 @@ namespace CineApp.Controllers
 
         public void SeleccionarFormaPago(string metodo)
         {
-
+            pago.MetodoPago = metodo;
+            Console.WriteLine("Forma de pago seleccionada: " + metodo);
         }
 
         public bool ConfirmarPago()

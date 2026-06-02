@@ -1,6 +1,5 @@
 using CineApp.Models;
 using CineApp.Views;
-
 namespace CineApp.Controllers
 {
     public class VentaController
@@ -35,7 +34,7 @@ namespace CineApp.Controllers
             Console.WriteLine(" Total calculado: " + venta.Total);
         }
 
-        public void VentasMenu(Empleado empleado, List<Entrada> entradas, List<Adicional> adicionales)
+        public void VentasMenu(Empleado empleado, List<Funcion> funciones, List<Adicional> adicionales)
         {
             int opcion;
             VentaView view = new VentaView(ventas);
@@ -47,7 +46,7 @@ namespace CineApp.Controllers
                 switch (opcion)
                 {
                     case 1:
-                        view.MostrarRegistro(empleado, entradas, adicionales);
+                        view.MostrarRegistro(empleado, funciones, adicionales);
                         break;
                     case 0:
                         break;

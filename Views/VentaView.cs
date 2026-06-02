@@ -17,19 +17,47 @@ namespace CineApp.Views
             Console.WriteLine("\n--- Ventas ---");
             Console.WriteLine("1. Registrar venta");
             Console.WriteLine("0. Volver");
+            Console.Write("Opcion: ");
             return int.Parse(Console.ReadLine());
         }
 
-        public void MostrarRegistro(Empleado empleado, List<Entrada> entradas, List<Adicional> adicionales)
+        public void MostrarRegistro(Empleado empleado, List<Funcion> funciones, List<Adicional> adicionales)
         {
             Console.WriteLine("--- Registrar Venta ---");
 
-            Venta venta = new Venta(1, empleado);
-            
-            if(entradas.Count > 0)
+            // 1. Elegir funcion
+            Console.WriteLine("\n --- Funciones disponibles ---");
+            Console.WriteLine(new FuncionController(funciones).Listar());
+
+            Console.Write("Ingrese el ID de la funcion: ");
+            int idFuncion = int.Parse(Console.ReadLine());
+
+            Funcion funcion = null;
+            foreach (Funcion f in funciones)
             {
-                venta.Entradas.Add(entradas[entradas.Count - 1]);
+                if(f.Id == idFuncion)
+                {
+                    funcion = f;
+                }
             }
+
+            if(funcion == null)
+            {
+                Console.WriteLine("Funcion no encontrada.");
+                return;
+            }
+
+            // 2. Cantidad de entradas
+            Console.Write("Ingrese cantidad de entradas: ");
+            int cantidad = int.Parse(Console.ReadLine());
+
+            // Crear venta y entrada
+            Venta venta = new Venta(1, empleado);
+            Entrada entrada = new Entrada(1, funcion, cantidad);
+            funcion.EntradasDisponibles -= cantidad;
+            venta.Entradas.Add(entrada);
+            
+            // 3. Adicionales
             Console.Write("¿Desea agregar adicionales? (s/n): ");
             if(Console.ReadLine() == "s")
             {
@@ -47,8 +75,25 @@ namespace CineApp.Views
                     }
                 }
             }
+
+            // 4. Calcular y mostrar total
             controller.CalcularTotal(venta);
+            Console.WriteLine("\n --- Resumen ---");
+            Console.WriteLine(venta.ToString());
+
+            foreach(Entrada e in venta.Entradas)
+            {
+                Console.WriteLine(e.ToString());
+            }
+            foreach(Adicional a in venta.Adicionales)
+            {
+                Console.WriteLine(a.ToString());
+            }
+
+            // 5. Forma de pago
+            new PagoView(new Pago(venta, "")).MostrarPago();
             controller.RegistrarVenta(venta);
+
         }
     }
 }

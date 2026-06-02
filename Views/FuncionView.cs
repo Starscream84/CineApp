@@ -51,6 +51,5 @@ namespace CineApp.Views
             Console.Write("Opcion: ");
             return int.Parse(Console.ReadLine());
         }
-
     }
 }

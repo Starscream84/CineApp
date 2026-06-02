@@ -1,6 +1,5 @@
 using CineApp.Models;
 using CineApp.Views;
-
 namespace CineApp.Controllers
 {
     public class SalaController

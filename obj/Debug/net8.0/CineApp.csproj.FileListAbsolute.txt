@@ -12,3 +12,4 @@ D:\Downloads\CineApp\obj\Debug\net8.0\refint\CineApp.dll
 D:\Downloads\CineApp\obj\Debug\net8.0\CineApp.pdb
 D:\Downloads\CineApp\obj\Debug\net8.0\CineApp.genruntimeconfig.cache
 D:\Downloads\CineApp\obj\Debug\net8.0\ref\CineApp.dll
+D:\Downloads\CineApp\obj\Debug\net8.0\CineApp.sourcelink.json

@@ -7,7 +7,7 @@ namespace CineApp.Views
     {
         private SalaController controller;
 
-        public SalaView(List<Sala>salas)
+        public SalaView(List<Sala> salas)
         {
             controller = new SalaController(salas);
         }
@@ -36,5 +36,6 @@ namespace CineApp.Views
             Console.Write("Opcion: ");
             return int.Parse(Console.ReadLine());
         }
+
     }
 }

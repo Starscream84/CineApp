@@ -65,8 +65,10 @@ namespace CineApp.Controllers
                     case 2:
                         new FuncionView(funciones).MostrarBusqueda();
                         break;
-                    case 0:
+                    case 3:
                         new FuncionView(funciones).MostrarDisponibilidad();
+                        break;
+                    case 0:
                         break;
                     default:
                         Console.WriteLine("Opcion invalida.");
