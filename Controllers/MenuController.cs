@@ -1,4 +1,5 @@
 ﻿using CineApp.Models;
+using CineApp.Utils;
 using CineApp.Views;
 using System;
 using System.Collections.Generic;
@@ -29,28 +30,28 @@ namespace CineApp.Controllers
                 switch (opcion)
                 {
                     case 1:
-                        PeliculaController peliculaController = new PeliculaController(cine.Peliculas);
+                        PeliculaController peliculaController = new PeliculaController(new JsonRepository<Pelicula>("peliculas"));
                         peliculaController.PeliculasMenu();
                         break;
                     case 2:
-                        FuncionController funcionController = new FuncionController(cine.Funciones);
+                        FuncionController funcionController = new FuncionController(new JsonRepository<Funcion>("funciones"));
                         funcionController.FuncionesMenu();
                         break;
                     case 3:
-                        SalaController salaController = new SalaController(cine.Salas);
+                        SalaController salaController = new SalaController(new JsonRepository<Sala>("salas"));
                         salaController.SalasMenu();
                         break;
                     case 4:
-                        AdicionalController adicionalController = new AdicionalController(cine.Adicionales);
+                        AdicionalController adicionalController = new AdicionalController(new JsonRepository<Adicional>("adicionales"));
                         adicionalController.AdicionalesMenu();
                         break;
                     case 5:
-                        VentaController ventaController = new VentaController(cine.Ventas);
-                        ventaController.VentasMenu(empleado, cine.Funciones, cine.Adicionales);
+                        VentaController ventaController = new VentaController(new JsonRepository<Venta>("ventas"));
+                        ventaController.VentasMenu(empleado, new JsonRepository<Funcion> ("funciones"), new JsonRepository<Adicional>("adicionales"));
                         break;
                     case 6:
                         EntradaController entradaController = new EntradaController(cine.Entradas);
-                        entradaController.EntradasMenu(cine.Funciones);
+                        entradaController.EntradasMenu(new JsonRepository<Funcion>("funciones"));
                         break;
                     default:
                         break;

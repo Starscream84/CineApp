@@ -1,6 +1,8 @@
 ﻿using System;
 using CineApp.Models;
 using CineApp.Controllers;
+using CineApp.Interfaces;
+using CineApp.Utils;
 using CineApp.Views;
 using System.Collections.Generic;
 using System.Linq;
@@ -12,12 +14,12 @@ namespace CineApp.Views
     public class EntradaView
     {
         private EntradaController controller;
-        private List<Funcion> funciones;
+        private IRepository<Funcion> repoFunciones;
 
-        public EntradaView(EntradaController controller, List<Funcion> funciones)
+        public EntradaView(EntradaController controller, IRepository<Funcion> repoFunciones)
         {
             this.controller = controller;
-            this.funciones = funciones;
+            this.repoFunciones = repoFunciones;
         }
 
         public int EntradaMenu()
@@ -38,11 +40,13 @@ namespace CineApp.Views
         {
             Console.Clear();
             Console.WriteLine(" Funciones disponibles");
-            FuncionController funcionController = new FuncionController(funciones);
+            FuncionController funcionController = new FuncionController(repoFunciones);
             Console.WriteLine(funcionController.Listar());
 
             Console.Write(" Ingrese el ID de funcion: ");
             int idFuncion = int.Parse(Console.ReadLine());
+
+            List<Funcion> funciones = repoFunciones.LeerTodos();
 
             Funcion funcion = null;
             foreach(Funcion f in funciones)

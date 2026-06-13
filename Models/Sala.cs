@@ -5,15 +5,15 @@ namespace CineApp.Models
         public int Id { get; set; }
 
         public static List<Sala> Lista = new();
-        public int Numero { get; set; }
+        public string Nombre { get; set; }
         public int Capacidad { get; set; }
         public bool Disponible { get; set; }
 
 
-        public Sala(int id, int numero, int capacidad)
+        public Sala(int id, string nombre, int capacidad)
         {
             Id = id;  
-            Numero = numero; 
+            Nombre = nombre; 
             Capacidad = capacidad;
             Disponible = true;
         }
@@ -21,6 +21,6 @@ namespace CineApp.Models
         public bool VerificarDisponibilidad() => Disponible;
 
         public override string ToString() =>
-            $" {Id} Sala {Numero} | Capacidad: {Capacidad} | Disponible: {Disponible}";
+            $" {Id} Sala {Nombre} | Capacidad: {Capacidad} | Disponible: {Disponible}";
     }
 }

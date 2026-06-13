@@ -1,5 +1,6 @@
 ﻿using CineApp.Controllers;
 using CineApp.Models;
+using CineApp.Utils;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -32,7 +33,7 @@ namespace CineApp.Views
             Console.WriteLine($" Bienvenido a {cine.Nombre}");
             Console.ResetColor();
 
-            EmpleadoView empleadoView = new EmpleadoView(cine.Empleados);
+            EmpleadoView empleadoView = new EmpleadoView(new JsonRepository<Empleado>("empleados"));
             Empleado empleado = empleadoView.MostrarAcceso();
 
             if (empleado == null)

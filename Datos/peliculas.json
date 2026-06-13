@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "nombre:": "Duna: Parte 2",
+    "genero": "Ciencia Ficci�n",
+    "duracion": 166,
+    "clasificacion": "+13",
+    "idioma": "Espa�ol",
+    "a�o": 2024
+  },
+  {
+    "id": "2",
+    "nombre": "Kung Fu Panda 4",
+    "genero": "Animaci�n",
+    "duracion": 94,
+    "clasificacion": "ATP",
+    "idioma": "Espa�ol",
+    "a�o": 2024
+  },
+  {
+    "id": 3,
+    "nombre": "Godzilla vs Kong 2",
+    "genero": "Acci�n",
+    "duracion": 115,
+    "clasificacion": "+13",
+    "idioma": "Ingles subtitulada",
+    "a�o": 2024
+  },
+  {
+    "id": 4,
+    "nombre": "Inside Out 2",
+    "genero": "Animaci�n",
+    "duracion": 100,
+    "clasificaion": "ATP",
+    "idioma": "Espa�ol",
+    "a�o": 2024
+  },
+  {
+    "id": 5,
+    "nombre": "Deadpool y Wolverine",
+    "genero": "Acci�n",
+    "duracion": 128,
+    "clasificacion": "+16",
+    "idioma": "Espa�ol",
+    "a�o": 2024
+  },
+  {
+    "id": 6,
+    "nombre": "El Planeta de los Simios",
+    "genero": "Ciencia Ficci�n",
+    "duracion": 145,
+    "clasificacion": "+13",
+    "idioma": "Ingles subtitulada",
+    "a�o": 2024
+  },
+  {
+    "id": 7,
+    "nombre": "Alien: Romulus",
+    "genero": "Terror",
+    "duracion": 119,
+    "clasificacion": "+16",
+    "idioma": "Espa�ol",
+    "a�o": 2024
+  },
+  {
+    "id": 8,
+    "nombre": "Beetlejuice Beetlejuice",
+    "genero": "Comedia",
+    "duracion": 104,
+    "Clasificacion": "+13",
+    "idioma": "Español",
+    "año": 2024
+  },
+  {
+    "id": 9,
+    "nombre": "Transformers One",
+    "genero": "Animacion",
+    "duracion": 104,
+    "clasificacion": "ATP",
+    "idioma": "Espa�ol",
+    "año": 2024
+  },
+  {
+    "id": 10,
+    "nombre": "Joker: Folie � Deux",
+    "genero": "Drama",
+    "duracion": 138,
+    "clasificacion": "+16",
+    "idioma": "Español",
+    "año": 2024
+  }
+]

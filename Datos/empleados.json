@@ -1,0 +1,14 @@
+[
+  {
+    "nombre": "Juan",
+    "contrasena": "12345"
+  },
+  {
+    "nombre": "Maria",
+    "contrasena": "abcde"
+  },
+  {
+    "nombre": "Claudia",
+    "contrasena": "67890"
+  }
+]

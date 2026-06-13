@@ -1,15 +1,22 @@
 using CineApp.Controllers;
+using CineApp.Interfaces;
 using CineApp.Models;
+using CineApp.Utils;
 
 namespace CineApp.Views
 {
     public class VentaView
     {
         private VentaController controller;
+        private IRepository<Funcion> repoFunciones;
+        private IRepository<Adicional> repoAdicionales;
 
-        public VentaView(VentaController controller)
+
+        public VentaView(VentaController controller, IRepository<Funcion> repoFunciones, IRepository<Adicional> repoAdicionales)
         {
             this.controller = controller;
+            this.repoFunciones = repoFunciones;
+            this.repoAdicionales = repoAdicionales;
         }
 
         public int VentaMenu()
@@ -33,7 +40,7 @@ namespace CineApp.Views
 
             // 1. Elegir funcion
             Console.WriteLine(" Funciones disponibles");
-            Console.WriteLine(new FuncionController(funciones).Listar());
+            Console.WriteLine(new FuncionController(repoFunciones).Listar());
 
             Console.Write("\n Ingrese el ID de la funcion: ");
             int idFuncion = int.Parse(Console.ReadLine());
@@ -69,7 +76,7 @@ namespace CineApp.Views
             Console.Write("\n ¿Desea agregar adicionales? (s/n): ");
             if(Console.ReadLine() == "s")
             {
-                AdicionalController adicionalController = new AdicionalController(adicionales);
+                AdicionalController adicionalController = new AdicionalController(repoAdicionales);
                 Console.WriteLine(adicionalController.Listar());
 
                 Console.Write("\n Ingrese el ID del adicional: ");

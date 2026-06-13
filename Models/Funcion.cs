@@ -1,9 +1,21 @@
+using System.Text.Json.Serialization;
+
 namespace CineApp.Models
 {
     public class Funcion
     {
         public int Id { get; set; }
+
+        // IDS para Json
+        [JsonPropertyName("peliculasId")]
+        public int PeliculaId { get; set; }
+
+        [JsonPropertyName("salasId")]
+        public int SalaId { get; set; }
+
+        [JsonIgnore]
         public Pelicula Pelicula { get; set; }
+        [JsonIgnore]
         public Sala Sala { get; set; }
         public DateTime Fecha { get; set; }
         public DateTime Horario { get; set; }
@@ -15,6 +27,8 @@ namespace CineApp.Models
             Id = id;
             Pelicula = pelicula; 
             Sala = sala;
+            PeliculaId = pelicula.Id;
+            SalaId = sala.Id;
             Fecha = fecha;
             Horario = horario; 
             Precio = precio;
@@ -22,6 +36,6 @@ namespace CineApp.Models
         }
 
         public override string ToString() =>
-            $" {Id, -4} {Pelicula.Nombre, -25} {Sala.Numero, -4} {Horario:dd/MM/yyyy HH:mm} {" ",-15} ${Precio:F2} {" ",-10} {EntradasDisponibles, -15}";
+            $" {Id, -4} {Pelicula.Nombre, -25} {Sala.Nombre, -4} {Horario:dd/MM/yyyy HH:mm} {" ",-15} ${Precio:F2} {" ",-10} {EntradasDisponibles, -15}";
     }
 }

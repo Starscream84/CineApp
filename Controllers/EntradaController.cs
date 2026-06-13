@@ -1,5 +1,6 @@
 ﻿using CineApp.Models;
 using CineApp.Views;
+using CineApp.Interfaces;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -32,7 +33,7 @@ namespace CineApp.Controllers
             }
         }
 
-        public void EntradasMenu(List<Funcion> funciones)
+        public void EntradasMenu(IRepository<Funcion> funciones)
         {
             int opcion = 0;
             EntradaView view = new EntradaView(this, funciones);

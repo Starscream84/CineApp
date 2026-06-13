@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "nombre": "1",
+    "capacidad": 230
+  },
+  {
+    "id": 2,
+    "nombre": "2",
+    "capacidad": 230
+  },
+  {
+    "id": 3,
+    "nombre": "3",
+    "capacidad": 230
+  }
+]

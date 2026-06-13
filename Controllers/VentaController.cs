@@ -1,13 +1,17 @@
 using CineApp.Models;
 using CineApp.Views;
+using CineApp.Interfaces;
+
 namespace CineApp.Controllers
 {
     public class VentaController
     {
+        private readonly IRepository<Venta> _repo;
         private List<Venta> ventas;
-        public VentaController(List<Venta> ventas)
+        public VentaController(IRepository<Venta> repo)
         {
-            this.ventas = ventas;
+            _repo = repo;
+            ventas = _repo.LeerTodos();
         }
 
         public void RegistrarVenta(Venta venta)
@@ -34,10 +38,15 @@ namespace CineApp.Controllers
             Console.WriteLine(" Total calculado: " + venta.Total);
         }
 
-        public void VentasMenu(Empleado empleado, List<Funcion> funciones, List<Adicional> adicionales)
+        public void Guardar()
+        {
+            _repo.GuardarTodos(ventas);
+        }
+
+        public void VentasMenu(Empleado empleado, IRepository<Funcion> repoFunciones, IRepository<Adicional> repoAdicionales)
         {
             int opcion;
-            VentaView view = new VentaView(this);
+            VentaView view = new VentaView(this, repoFunciones, repoAdicionales);
 
             do
             {
@@ -46,6 +55,8 @@ namespace CineApp.Controllers
                 switch (opcion)
                 {
                     case 1:
+                        List<Funcion> funciones = repoFunciones.LeerTodos();
+                        List<Adicional> adicionales = repoAdicionales.LeerTodos();
                         view.MostrarRegistro(empleado, funciones, adicionales);
                         break;
                     case 0:

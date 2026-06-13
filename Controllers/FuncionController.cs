@@ -6,11 +6,13 @@ namespace CineApp.Controllers
 {
     public class FuncionController : IReportable
     {
+        private readonly IRepository<Funcion> _repo;
         private List<Funcion> funciones;
 
-        public FuncionController(List<Funcion> funciones)
+        public FuncionController(IRepository<Funcion> repo)
         {
-            this.funciones = funciones;
+            _repo = repo;
+            funciones = _repo.LeerTodos();
         }
 
         public string Listar()

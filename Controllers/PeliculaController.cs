@@ -6,11 +6,13 @@ namespace CineApp.Controllers
 {
     public class PeliculaController : IReportable
     {
+        private readonly IRepository<Pelicula> _repo;
         private List<Pelicula> peliculas;
 
-        public PeliculaController(List<Pelicula> peliculas)
+        public PeliculaController(IRepository<Pelicula> repo)
         {
-            this.peliculas = peliculas;
+            _repo = repo;
+            peliculas = _repo.LeerTodos();
         }
 
         public string Listar()

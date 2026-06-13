@@ -1,0 +1,25 @@
+[
+  "cine.Adicionales.Add(new",
+  "Adicional(1",
+  "Pochoclos",
+  9000,
+  34,
+  "Comida"
+  "));",
+  ,
+  "cine.Adicionales.Add(new",
+  "Adicional(2",
+  "Gaseosa",
+  1900,
+  22,
+  "Bebida"
+  "));",
+  ,
+  "cine.Adicionales.Add(new",
+  "Adicional(3",
+  "Nachos",
+  7000,
+  12,
+  "Comida"
+  "));",
+]

@@ -1,14 +1,15 @@
 using CineApp.Controllers;
 using CineApp.Models;
+using CineApp.Interfaces;
 
 namespace CineApp.Views
 {
     public class EmpleadoView
     {
         private EmpleadoController controller;
-        public EmpleadoView(List<Empleado> empleados)
+        public EmpleadoView(IRepository<Empleado> repo)
         {
-            controller = new EmpleadoController(empleados);
+            controller = new EmpleadoController(repo);
         }
 
         public Empleado MostrarAcceso()

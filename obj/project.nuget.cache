@@ -1,18 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "9pvh12QlfS0=",
+  "dgSpecHash": "eLgH3fXbImo=",
   "success": true,
   "projectFilePath": "D:\\Downloads\\CineApp\\CineApp.csproj",
   "expectedPackageFiles": [],
-  "logs": [
-    {
-      "code": "Undefined",
-      "level": "Warning",
-      "message": "Problema al leer el archivo de caché D:\\Downloads\\CineApp\\obj\\project.nuget.cache : '<' is an invalid start of a property name. Expected a '\"'. Path: $ | LineNumber: 2 | BytePositionInLine: 0.",
-      "projectPath": "D:\\Downloads\\CineApp\\CineApp.csproj",
-      "warningLevel": 1,
-      "filePath": "D:\\Downloads\\CineApp\\CineApp.csproj",
-      "targetGraphs": []
-    }
-  ]
+  "logs": []
 }

@@ -1,5 +1,6 @@
 ﻿using System;
 using CineApp.Models;
+using CineApp.Interfaces;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -9,12 +10,16 @@ namespace CineApp.Controllers
 {
     public class EmpleadoController
     {
+        private readonly IRepository<Empleado> _repo;
         private List<Empleado> empleados;
 
-        public EmpleadoController(List<Empleado> empleados)
+        public EmpleadoController(IRepository<Empleado> repo)
         {
-            this.empleados = empleados;
+            _repo = repo;
+            empleados = _repo.LeerTodos();
+            
         }
+
         public Empleado BuscarEmpleado(string nombre) 
         {
             foreach (Empleado e in empleados)

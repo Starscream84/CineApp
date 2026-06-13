@@ -1,14 +1,18 @@
 using CineApp.Models;
 using CineApp.Views;
+using CineApp.Interfaces;
+
 namespace CineApp.Controllers
 {
     public class SalaController
     {
+        private readonly IRepository<Sala> _repo;
         private List<Sala> salas;
 
-        public SalaController(List<Sala> salas)
+        public SalaController(IRepository<Sala> repo)
         {
-            this.salas = salas;
+            _repo = repo;
+            salas = _repo.LeerTodos();
         }
 
         public string VerSala()

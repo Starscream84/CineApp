@@ -11,11 +11,13 @@ namespace CineApp.Controllers
 {
     public class AdicionalController : IReportable
     {
+        private readonly IRepository<Adicional> _repo;
         private List<Adicional> adicional;
 
-        public AdicionalController(List<Adicional> adicional)
+        public AdicionalController(IRepository<Adicional> repo)
         {
-            this.adicional = adicional;
+            _repo = repo;
+            adicional = _repo.LeerTodos();
         }
 
         public string Listar()
