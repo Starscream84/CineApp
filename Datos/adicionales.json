@@ -1,25 +1,30 @@
 [
-  "cine.Adicionales.Add(new",
-  "Adicional(1",
-  "Pochoclos",
-  9000,
-  34,
-  "Comida"
-  "));",
-  ,
-  "cine.Adicionales.Add(new",
-  "Adicional(2",
-  "Gaseosa",
-  1900,
-  22,
-  "Bebida"
-  "));",
-  ,
-  "cine.Adicionales.Add(new",
-  "Adicional(3",
-  "Nachos",
-  7000,
-  12,
-  "Comida"
-  "));",
+  {
+    "id": 1,
+    "nombre": "Pochoclo",
+    "precio": 9000,
+    "cantidad": 34,
+    "categoria": "Comida"
+  },
+  {
+    "id": 2,
+    "nombre": "Gaseosa x 500ml",
+    "precio": 7000,
+    "cantidad": 12,
+    "categoria": "Bebida"
+  },
+  {
+    "id": 3,
+    "nombre": "Nachos",
+    "precio": 7000,
+    "cantidad": 19,
+    "categoria": "Comida"
+  },
+  {
+    "id": 4,
+    "nombre": "Agua x 500ml",
+    "precio": 6000,
+    "cantidad": 12,
+    "categoria": "Bebida"
+  }
 ]

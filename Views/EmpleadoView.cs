@@ -1,6 +1,7 @@
 using CineApp.Controllers;
 using CineApp.Models;
 using CineApp.Interfaces;
+using CineApp.Utils;
 
 namespace CineApp.Views
 {

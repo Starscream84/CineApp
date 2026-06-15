@@ -12,7 +12,7 @@ namespace CineApp.Utils
     {
         private readonly string _rutaArchivo;
         public JsonRepository(string ruta) => _rutaArchivo = ruta;
-
+        
         public List<T> LeerTodos()
         {
             if (!File.Exists(_rutaArchivo)) return new();

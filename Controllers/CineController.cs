@@ -1,4 +1,5 @@
 ﻿using CineApp.Models;
+using CineApp.Utils;
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -20,7 +21,6 @@ namespace CineApp.Controllers
 
         private void CargarDatos()
         {
-            
         }
 
         public Cine ObtenerCine()

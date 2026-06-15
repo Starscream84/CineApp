@@ -31,7 +31,7 @@ namespace CineApp.Controllers
 
             foreach(Funcion f in funciones)
             {
-                if(f.Pelicula.Nombre.Contains(nombre, StringComparison.OrdinalIgnoreCase))
+                if(f.Pelicula != null && f.Pelicula.Nombre.Contains(nombre, StringComparison.OrdinalIgnoreCase))
                 {
                     return f.ToString();
                 }
@@ -78,5 +78,6 @@ namespace CineApp.Controllers
                 }
             } while (opcion != 0);
         }
+
     }
 }

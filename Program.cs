@@ -7,12 +7,12 @@ class Program
 {
     static void Main(string[] args)
     {
-        var repoEmpleados = new JsonRepository<Empleado>("empleados");
-        var repoPeliculas = new JsonRepository<Pelicula>("peliculas");
-        var repoSalas = new JsonRepository<Sala>("salas");
-        var repoFunciones = new JsonRepository<Funcion>("funciones");
-        var repoAdicionales = new JsonRepository<Adicional>("adicionales");
-        var repoVentas = new JsonRepository<Venta>("ventas");
+        var repoEmpleados = new JsonRepository<Empleado>("empleados.json");
+        var repoPeliculas = new JsonRepository<Pelicula>("peliculas.json");
+        var repoSalas = new JsonRepository<Sala>("salas.json");
+        var repoFunciones = new JsonRepository<Funcion>("funciones.json");
+        var repoAdicionales = new JsonRepository<Adicional>("adicionales.json");
+        var repoVentas = new JsonRepository<Venta>("ventas.json");
 
         var ctrlEmpleado = new EmpleadoController(repoEmpleados);
         var ctrlPelicula = new PeliculaController(repoPeliculas);

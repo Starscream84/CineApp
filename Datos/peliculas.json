@@ -2,56 +2,56 @@
   {
     "id": 1,
     "nombre:": "Duna: Parte 2",
-    "genero": "Ciencia Ficci�n",
+    "genero": "Ciencia Ficci\u00F3n",
     "duracion": 166,
     "clasificacion": "+13",
-    "idioma": "Espa�ol",
-    "a�o": 2024
+    "idioma": "Espa\u00F1ol",
+    "a\u00F1o": 2024
   },
   {
     "id": "2",
     "nombre": "Kung Fu Panda 4",
-    "genero": "Animaci�n",
+    "genero": "Animaci\u00F3n",
     "duracion": 94,
     "clasificacion": "ATP",
-    "idioma": "Espa�ol",
-    "a�o": 2024
+    "idioma": "Espa\u00F1ol",
+    "a\u00F1o": 2024
   },
   {
     "id": 3,
     "nombre": "Godzilla vs Kong 2",
-    "genero": "Acci�n",
+    "genero": "Acci\u00F3n",
     "duracion": 115,
     "clasificacion": "+13",
     "idioma": "Ingles subtitulada",
-    "a�o": 2024
+    "a\u00F1o": 2024
   },
   {
     "id": 4,
     "nombre": "Inside Out 2",
-    "genero": "Animaci�n",
+    "genero": "Animaci\u00F3n",
     "duracion": 100,
     "clasificaion": "ATP",
-    "idioma": "Espa�ol",
-    "a�o": 2024
+    "idioma": "Espa\u00F1ol",
+    "a\u00F1o": 2024
   },
   {
     "id": 5,
     "nombre": "Deadpool y Wolverine",
-    "genero": "Acci�n",
+    "genero": "Acci\u00F3n",
     "duracion": 128,
     "clasificacion": "+16",
-    "idioma": "Espa�ol",
-    "a�o": 2024
+    "idioma": "Espa\u00F1ol",
+    "a\u00F1o": 2024
   },
   {
     "id": 6,
     "nombre": "El Planeta de los Simios",
-    "genero": "Ciencia Ficci�n",
+    "genero": "Ciencia Ficci\u00F3n",
     "duracion": 145,
     "clasificacion": "+13",
     "idioma": "Ingles subtitulada",
-    "a�o": 2024
+    "a\u00F1o": 2024
   },
   {
     "id": 7,
@@ -59,8 +59,8 @@
     "genero": "Terror",
     "duracion": 119,
     "clasificacion": "+16",
-    "idioma": "Espa�ol",
-    "a�o": 2024
+    "idioma": "Espa\u00F1ol",
+    "a\u00F1o": 2024
   },
   {
     "id": 8,
@@ -68,8 +68,8 @@
     "genero": "Comedia",
     "duracion": 104,
     "Clasificacion": "+13",
-    "idioma": "Español",
-    "año": 2024
+    "idioma": "Espa\u00F1ol",
+    "a\u00F1o": 2024
   },
   {
     "id": 9,
@@ -77,16 +77,16 @@
     "genero": "Animacion",
     "duracion": 104,
     "clasificacion": "ATP",
-    "idioma": "Espa�ol",
-    "año": 2024
+    "idioma": "Espa\u00F1ol",
+    "a\u00F1o": 2024
   },
   {
     "id": 10,
-    "nombre": "Joker: Folie � Deux",
+    "nombre": "Joker: Folie \u00E1 Deux",
     "genero": "Drama",
     "duracion": 138,
     "clasificacion": "+16",
-    "idioma": "Español",
-    "año": 2024
+    "idioma": "Espa\u00F1ol",
+    "a\u00F1o": 2024
   }
 ]

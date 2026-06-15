@@ -1,6 +1,7 @@
 ﻿using System;
 using CineApp.Models;
 using CineApp.Interfaces;
+using CineApp.Utils;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
