@@ -1,6 +1,8 @@
+using CineApp.Interfaces;
+
 namespace CineApp.Models
 {
-    public class Adicional
+    public class Adicional : IEntidad
     {
         public int Id { get; set; }
         public string Nombre { get; set; }

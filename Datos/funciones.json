@@ -6,7 +6,7 @@
     "fecha": "2026-06-13T00:00:00",
     "horario": "2026-06-13T19:45:00",
     "precio": 12000,
-    "entradas": 160
+    "entradasDisponibles": 160
   },
   {
     "id": 2,
@@ -15,7 +15,7 @@
     "fecha": "2026-06-13T00:00:00",
     "horario": "2026-06-13T21:30:00",
     "precio": 12000,
-    "entradas": 160
+    "entradasDisponibles": 160
   },
   {
     "id": 3,
@@ -24,7 +24,7 @@
     "fecha": "2026-06-13T00:00:00",
     "horario": "2026-06-13T22:15:00",
     "precio": 12000,
-    "entradas": 160
+    "entradasDisponibles": 160
   },
   {
     "id": 4,
@@ -33,6 +33,6 @@
     "fecha": "2026-06-13T00:00:00",
     "horario": "2026-06-13T22:30:00",
     "precio": 12000,
-    "entradas": 160
+    "entradasDisponibles": 160
   }
 ]

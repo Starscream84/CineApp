@@ -7,29 +7,34 @@ namespace CineApp.Controllers
     public class FuncionController : IReportable
     {
         private readonly IRepository<Funcion> _repo;
-        private List<Funcion> funciones;
+        private readonly IRepository<Pelicula> _repoPeliculas;
+        private readonly IRepository<Sala> _repoSalas;
 
-        public FuncionController(IRepository<Funcion> repo)
+        public FuncionController(IRepository<Funcion> repo, IRepository<Pelicula> repoPeliculas, IRepository<Sala> repoSalas)
         {
             _repo = repo;
-            funciones = _repo.LeerTodos();
+            _repoPeliculas = repoPeliculas;
+            _repoSalas = repoSalas;
         }
 
         public string Listar()
         {
             string resultado = "";
-            foreach (Funcion f in funciones)
+            foreach (Funcion f in _repo.LeerTodos())
             {
                 resultado += f.ToString() + "\n";
             }
             return resultado;
         }
 
+        public Funcion BuscarPorId(int id) => _repo.BuscarPorId(id);
+
+        public void Actualizar(Funcion funcion) => _repo.Actualizar(funcion);
         public string Buscar(string nombre)
         {
             
 
-            foreach(Funcion f in funciones)
+            foreach(Funcion f in _repo.LeerTodos())
             {
                 if(f.Pelicula != null && f.Pelicula.Nombre.Contains(nombre, StringComparison.OrdinalIgnoreCase))
                 {
@@ -41,7 +46,7 @@ namespace CineApp.Controllers
 
         public bool VerificarDisponibilidad(int id)
         {
-            foreach(Funcion f in funciones)
+            foreach(Funcion f in _repo.LeerTodos())
             {
                 if(f.Id == id)
                 {

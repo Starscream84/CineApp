@@ -1,6 +1,8 @@
+using CineApp.Interfaces;
+
 namespace CineApp.Models
 {
-    public class Pelicula
+    public class Pelicula : IEntidad
     {
         public static List<Pelicula> Lista = new();
 

@@ -1,6 +1,8 @@
+using CineApp.Interfaces;
+
 namespace CineApp.Models
 {
-    public class Sala
+    public class Sala : IEntidad
     {
         public int Id { get; set; }
 

@@ -1,31 +1,32 @@
-﻿using CineApp.Models;
-using CineApp.Utils;
+﻿using CineApp.Interfaces;
+using CineApp.Models;
 using System;
-using System.Collections;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace CineApp.Controllers
 {
     public class CineController
     {
-        private Cine cine;
+        public EmpleadoController Empleados { get; }
+        public PeliculaController Peliculas { get; }
+        public SalaController Salas { get; }
+        public FuncionController Funciones { get; }
+        public AdicionalController Adicionales { get; }
+        public VentaController Ventas { get; }
 
-        public CineController(Cine cine)
+        public CineController(
+            IRepository<Empleado> repoEmpleados,
+            IRepository<Pelicula> repoPeliculas,
+            IRepository<Sala> repoSalas,
+            IRepository<Funcion> repoFunciones,
+            IRepository<Adicional> repoAdicionales,
+            IRepository<Venta> repoVentas)
         {
-            this.cine = cine;
-            CargarDatos();
-        }
-
-        private void CargarDatos()
-        {
-        }
-
-        public Cine ObtenerCine()
-        {
-            return cine;
+            Empleados = new EmpleadoController(repoEmpleados);
+            Peliculas = new PeliculaController(repoPeliculas);
+            Salas = new SalaController(repoSalas);
+            Funciones = new FuncionController(repoFunciones, repoPeliculas, repoSalas);
+            Adicionales = new AdicionalController(repoAdicionales);
+            Ventas = new VentaController(repoVentas, Funciones, Adicionales);
         }
     }
 }

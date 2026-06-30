@@ -14,12 +14,12 @@ namespace CineApp.Views
     public class EntradaView
     {
         private EntradaController controller;
-        private IRepository<Funcion> repoFunciones;
+        private readonly FuncionController funcionController;
 
         public EntradaView(EntradaController controller, IRepository<Funcion> repoFunciones)
         {
             this.controller = controller;
-            this.repoFunciones = repoFunciones;
+            this.funcionController = funcionController;
         }
 
         public int EntradaMenu()
@@ -40,22 +40,12 @@ namespace CineApp.Views
         {
             Console.Clear();
             Console.WriteLine(" Funciones disponibles");
-            FuncionController funcionController = new FuncionController(repoFunciones);
             Console.WriteLine(funcionController.Listar());
 
             Console.Write(" Ingrese el ID de funcion: ");
             int idFuncion = int.Parse(Console.ReadLine());
 
-            List<Funcion> funciones = repoFunciones.LeerTodos();
-
-            Funcion funcion = null;
-            foreach(Funcion f in funciones)
-            {
-                if(f.Id == idFuncion)
-                {
-                    funcion = f;
-                }
-            }
+            Funcion funcion = funcionController.BuscarPorId(idFuncion);
 
             if(funcion == null)
             {

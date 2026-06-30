@@ -1,13 +1,16 @@
 [
   {
+    "id": 1,
     "nombre": "Juan",
     "contrasena": "12345"
   },
   {
+    "id": 2,
     "nombre": "Maria",
     "contrasena": "abcde"
   },
   {
+    "id": 3,
     "nombre": "Claudia",
     "contrasena": "67890"
   }

@@ -1,7 +1,10 @@
+using CineApp.Interfaces;
+
 namespace CineApp.Models
 {
-    public class Empleado
+    public class Empleado : IEntidad
     {
+        public int Id { get; set; }
         public string Nombre { get; set; }
         public string Contrasena { get; set; }
 

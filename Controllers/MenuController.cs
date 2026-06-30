@@ -11,18 +11,18 @@ namespace CineApp.Controllers
 {
     public class MenuController
     {
-        private Cine cine;
-        private Empleado empleado;
+        private readonly CineController cineController;
+        private readonly Empleado empleado;
 
-        public MenuController(Cine cine, Empleado empleado) 
+        public MenuController(CineController cineController, Empleado empleado) 
         {
-            this.cine = cine;
+            this.cineController = cineController;
             this.empleado = empleado;
         }
         public void IniciarMenu()
         {
             int opcion = 0;
-            CineView view = new CineView(cine);
+            CineView view = new CineView(cineController);
 
             do
             {
@@ -30,30 +30,25 @@ namespace CineApp.Controllers
                 switch (opcion)
                 {
                     case 1:
-                        PeliculaController peliculaController = new PeliculaController(new JsonRepository<Pelicula>("peliculas"));
-                        peliculaController.PeliculasMenu();
+                        cineController.Peliculas.PeliculasMenu();
                         break;
                     case 2:
-                        FuncionController funcionController = new FuncionController(new JsonRepository<Funcion>("funciones"));
-                        funcionController.FuncionesMenu();
+                        cineController.Funciones.FuncionesMenu();
                         break;
                     case 3:
-                        SalaController salaController = new SalaController(new JsonRepository<Sala>("salas"));
-                        salaController.SalasMenu();
+                        cineController.Salas.SalasMenu();
                         break;
                     case 4:
-                        AdicionalController adicionalController = new AdicionalController(new JsonRepository<Adicional>("adicionales"));
-                        adicionalController.AdicionalesMenu();
+                        cineController.Adicionales.AdicionalesMenu();
                         break;
                     case 5:
-                        VentaController ventaController = new VentaController(new JsonRepository<Venta>("ventas"));
-                        ventaController.VentasMenu(empleado, new JsonRepository<Funcion> ("funciones"), new JsonRepository<Adicional>("adicionales"));
+                        cineController.Ventas.VentasMenu(empleado);
                         break;
-                    case 6:
-                        EntradaController entradaController = new EntradaController(cine.Entradas);
-                        entradaController.EntradasMenu(new JsonRepository<Funcion>("funciones"));
+                    case 0:
+                        Console.WriteLine(" Saliendo del programa...");
                         break;
                     default:
+                        Console.WriteLine("Opcion invalida.");
                         break;
                 }
             } while (opcion != 0);

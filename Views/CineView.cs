@@ -2,38 +2,26 @@
 using CineApp.Models;
 using CineApp.Utils;
 using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace CineApp.Views
 {
     public class CineView
     {
-        private CineController controller;
+        private readonly CineController controller;
         private Cine cine;
 
-        public CineView()
+        public CineView(CineController controller)
         {
-            cine = new Cine("Cine Broadway");
-            controller = new CineController(cine);
+            this.controller = controller;
         }
-
-        public CineView(Cine cine)
-        {
-            this.cine = cine;
-            controller = new CineController(cine);
-        } 
 
         public void CineAcceso()
         {
             Console.ForegroundColor = ConsoleColor.Green;
-            Console.WriteLine($" Bienvenido a {cine.Nombre}");
+            Console.WriteLine($" Bienvenido a Cine Broadway");
             Console.ResetColor();
 
-            EmpleadoView empleadoView = new EmpleadoView(new JsonRepository<Empleado>("empleados"));
+            EmpleadoView empleadoView = new EmpleadoView(controller.Empleados);
             Empleado empleado = empleadoView.MostrarAcceso();
 
             if (empleado == null)
@@ -45,7 +33,7 @@ namespace CineApp.Views
             }
 
             Console.Clear();
-            new MenuController(cine, empleado).IniciarMenu();
+            new MenuController(controller, empleado).IniciarMenu();
             
         }
 

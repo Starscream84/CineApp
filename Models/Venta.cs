@@ -2,7 +2,7 @@ using CineApp.Interfaces;
 
 namespace CineApp.Models
 {
-    public class Venta
+    public class Venta : IEntidad
     {
         public int Id { get; set; }
         public DateTime Fecha { get; set; }

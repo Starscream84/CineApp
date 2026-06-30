@@ -1,14 +1,16 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace CineApp.Interfaces
 {
-    public interface IRepository<T>
+    public interface IRepository<T> where T : IEntidad
     {
         List<T> LeerTodos();
-        void GuardarTodos(List<T> lista);
+        void GuardarTodos(List<T> items);
+
+        T? BuscarPorId(int id);
+        void Agregar(T item);
+        void Actualizar(T item);
+
+        void Eliminar(int id);
     }
 }

@@ -1,16 +1,14 @@
 using CineApp.Controllers;
 using CineApp.Models;
-using CineApp.Interfaces;
-using CineApp.Utils;
 
 namespace CineApp.Views
 {
     public class EmpleadoView
     {
-        private EmpleadoController controller;
-        public EmpleadoView(IRepository<Empleado> repo)
+        private readonly EmpleadoController controller;
+        public EmpleadoView(EmpleadoController controller)
         {
-            controller = new EmpleadoController(repo);
+            this.controller = controller;
         }
 
         public Empleado MostrarAcceso()
@@ -39,7 +37,7 @@ namespace CineApp.Views
                 Console.Write(" Contraseña: ");
                 string contrasena = Console.ReadLine();
 
-                if (string.IsNullOrWhiteSpace(nombre))
+                if (string.IsNullOrWhiteSpace(contrasena))
                 {
                     Console.WriteLine(" Contraseña no puede estar vacia");
                     Console.WriteLine();

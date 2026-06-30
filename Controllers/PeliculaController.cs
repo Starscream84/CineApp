@@ -7,16 +7,16 @@ namespace CineApp.Controllers
     public class PeliculaController : IReportable
     {
         private readonly IRepository<Pelicula> _repo;
-        private List<Pelicula> peliculas;
 
         public PeliculaController(IRepository<Pelicula> repo)
         {
             _repo = repo;
-            peliculas = _repo.LeerTodos();
         }
 
         public string Listar()
         {
+            List<Pelicula> peliculas = _repo.LeerTodos();
+
             string resultado = "";
             foreach(Pelicula p in peliculas)
             {
@@ -27,8 +27,9 @@ namespace CineApp.Controllers
 
         public string Buscar(string nombre)
         {
-            
-            foreach(Pelicula p in peliculas)
+            List<Pelicula> peliculas = _repo.LeerTodos();
+
+            foreach (Pelicula p in peliculas)
             {
                 if(p.Nombre.Contains(nombre, StringComparison.OrdinalIgnoreCase))
                 {

@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "nombre:": "Duna: Parte 2",
+    "nombre": "Duna: Parte 2",
     "genero": "Ciencia Ficci\u00F3n",
     "duracion": 166,
     "clasificacion": "+13",
@@ -9,7 +9,7 @@
     "a\u00F1o": 2024
   },
   {
-    "id": "2",
+    "id": 2,
     "nombre": "Kung Fu Panda 4",
     "genero": "Animaci\u00F3n",
     "duracion": 94,
@@ -67,7 +67,7 @@
     "nombre": "Beetlejuice Beetlejuice",
     "genero": "Comedia",
     "duracion": 104,
-    "Clasificacion": "+13",
+    "clasificacion": "+13",
     "idioma": "Espa\u00F1ol",
     "a\u00F1o": 2024
   },

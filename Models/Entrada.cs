@@ -1,6 +1,8 @@
+using CineApp.Interfaces;
+
 namespace CineApp.Models
 {
-    public class Entrada
+    public class Entrada : IEntidad
     {
         public int Id { get; set; }
         public Funcion Funcion { get; set; }

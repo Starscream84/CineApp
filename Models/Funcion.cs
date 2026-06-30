@@ -1,8 +1,9 @@
 using System.Text.Json.Serialization;
+using CineApp.Interfaces;
 
 namespace CineApp.Models
 {
-    public class Funcion
+    public class Funcion : IEntidad
     {
         public int Id { get; set; }
 

@@ -2,26 +2,21 @@
 using CineApp.Models;
 using CineApp.Views;
 using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
 namespace CineApp.Controllers
 {
     public class AdicionalController : IReportable
     {
         private readonly IRepository<Adicional> _repo;
-        private List<Adicional> adicional;
 
         public AdicionalController(IRepository<Adicional> repo)
         {
             _repo = repo;
-            adicional = _repo.LeerTodos();
         }
 
         public string Listar()
         {
+            List<Adicional> adicional = _repo.LeerTodos();
+
             string resultado = "";
             foreach (Adicional a in adicional)
             {
@@ -30,8 +25,11 @@ namespace CineApp.Controllers
             return resultado;
         }
 
+        public Adicional BuscarPorId(int id) => _repo.BuscarPorId(id);
         public string Buscar(string nombre)
         {
+            List<Adicional> adicional = _repo.LeerTodos();
+
             foreach (Adicional a in adicional)
             {
                 if (a.Nombre.Contains(nombre, StringComparison.OrdinalIgnoreCase))

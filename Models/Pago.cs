@@ -1,7 +1,10 @@
+using CineApp.Interfaces;
+
 namespace CineApp.Models
 {
-    public  class Pago
+    public  class Pago : IEntidad
     {
+        public int Id { get; set; }
         public double Monto { get; set; }
         public string MetodoPago { get; set; }
         public string Estado { get; set; }

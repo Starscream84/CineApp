@@ -12,35 +12,27 @@ namespace CineApp.Controllers
     public class EmpleadoController
     {
         private readonly IRepository<Empleado> _repo;
-        private List<Empleado> empleados;
 
         public EmpleadoController(IRepository<Empleado> repo)
         {
             _repo = repo;
-            empleados = _repo.LeerTodos();
-            
         }
 
         public Empleado BuscarEmpleado(string nombre) 
         {
-            foreach (Empleado e in empleados)
-            {
-                if(e.Nombre.Equals(nombre, StringComparison.OrdinalIgnoreCase))
-                {
-                    return e;
-                }
-            }
-            return null;
+            List<Empleado> empleados = _repo.LeerTodos();
+
+            return empleados.FirstOrDefault(e =>
+             e.Nombre.Equals(nombre, StringComparison.OrdinalIgnoreCase));
         }
+        
 
         public Empleado AccesoEmpleado(string nombre, string contrasena)
         {
-            foreach (Empleado e in empleados)
+            Empleado empleado = BuscarEmpleado(nombre);
+            if(empleado != null && empleado.Contrasena == contrasena)
             {
-                if (e.Nombre.Equals(nombre, StringComparison.OrdinalIgnoreCase) && e.Contrasena == contrasena)
-                {
-                    return e;
-                }
+                return empleado;
             }
             return null;
         }

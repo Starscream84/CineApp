@@ -7,21 +7,20 @@ class Program
 {
     static void Main(string[] args)
     {
-        var repoEmpleados = new JsonRepository<Empleado>("empleados.json");
-        var repoPeliculas = new JsonRepository<Pelicula>("peliculas.json");
-        var repoSalas = new JsonRepository<Sala>("salas.json");
-        var repoFunciones = new JsonRepository<Funcion>("funciones.json");
-        var repoAdicionales = new JsonRepository<Adicional>("adicionales.json");
-        var repoVentas = new JsonRepository<Venta>("ventas.json");
+        // Repositorios
+        var repoEmpleados = new JsonRepository<Empleado>("empleados");
+        var repoPeliculas = new JsonRepository<Pelicula>("peliculas");
+        var repoSalas = new JsonRepository<Sala>("salas");
+        var repoFunciones = new JsonRepository<Funcion>("funciones");
+        var repoAdicionales = new JsonRepository<Adicional>("adicionales");
+        var repoVentas = new JsonRepository<Venta>("ventas");
 
-        var ctrlEmpleado = new EmpleadoController(repoEmpleados);
-        var ctrlPelicula = new PeliculaController(repoPeliculas);
-        var ctrlSala = new SalaController(repoSalas);
-        var ctrlFunciones = new FuncionController(repoFunciones);
-        var ctrlAdicionales = new AdicionalController(repoAdicionales);
-        var ctrlVentas = new VentaController(repoVentas);
+        // Inyectarlos en Controllers
+        var cineController = new CineController(
+            repoEmpleados, repoPeliculas, repoSalas, repoFunciones,
+            repoAdicionales, repoVentas);
 
-        CineView cineView = new CineView();
+        CineView cineView = new CineView(cineController);
         cineView.CineAcceso();
 
         Console.ReadKey();
